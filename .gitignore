@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# Local JARs (managed via pom.xml)
+lib/
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.class
